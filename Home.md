@@ -3,7 +3,7 @@ Welcome to the time_series_forecasting wiki!
 **Table des matières**
 
 * git
-* conda
-* Barna.py
+* [conda](https://github.com/JoCrotaux/time_series_forecasting/wiki/conda)
+* [Barna.py](https://github.com/JoCrotaux/time_series_forecasting/wiki/Barna.py)
 * 
 
