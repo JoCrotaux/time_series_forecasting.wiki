@@ -27,6 +27,5 @@ Barna.py est un header contenant des fonctions susceptibles de nous être utile.
 		Calculate moving averages of a numpy serie and related bollingers bands
 			output np_matrix [SIZE : len(np_matrix) Lines, 3 Columns] : MA, bollinger_up, bollinger_down
 
-* `plotBollingers(np_series, bollingers, window = 20, scale=1.96)`:#ATTENTION PROBLEM
-
+* `plotBollingers(np_series, bollingers, window = 20, scale=1.96)`:
 * 
